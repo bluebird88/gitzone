@@ -1,2 +1,2 @@
 # gitzone
-gitzone: git练习场
+"Git skilling zone"
